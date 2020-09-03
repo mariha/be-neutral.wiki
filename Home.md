@@ -2,10 +2,6 @@ Welcome to the beNeutral wiki!
 
 ***
 
-[Join us on Slack](https://join.slack.com/t/co2-neutral/shared_invite/zt-h6klbvbo-8lifcdKDnr7ysmycG9TuJw) to ask any questions regarding contributing, feedback or really anything project related.
-
-***
-
 Some potentially interesting links:
 
 * BeNeutral explainer: https://youtu.be/xNfSOVd756A
