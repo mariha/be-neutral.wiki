@@ -95,3 +95,14 @@ Indirect: 32% z 27% => 9%
 
 https://www.epa.gov/ghgemissions/sources-greenhouse-gas-emissions#commercial-and-residential - direct emission, US
 https://www.epa.gov/ghgemissions/sources-greenhouse-gas-emissions#electricity - indirect emission, US
+
+---
+https://behavior.rare.org/resources/seven-pathways-to-achieve-climate-impact/
+
+Any solution to the climate crisis must involve the United States dramatically reducing its greenhouse gas emissions, but as individuals, we often feel powerless in the face of the scale of change needed. However, voluntary actions at the individual and household level can significantly contribute to overall U.S. emissions reductions and can do so in the absence of policy.
+
+This report from Rare’s Center for Behavior & the Environment identifies seven behaviors that have the greatest practical potential to reduce U.S. emissions. **Increasing adoption of each of these behaviors among relevant demographics by just 10% could reduce the projected gap to delivering the U.S. commitment under the Paris Agreement by 80%.**
+
+Each Behavior’s Contribution Toward Target Adoption Goal in 2025 Mitigation Plan
+Reducing emissions from a Business as Usual (BAU) scenario to a behavior change adoption scenario.
+Highlights: Carbon offset - 46%, Purchase green energy - 11%
