@@ -11,5 +11,3 @@ Some potentially interesting links:
 * [Carbon-neutral communities](https://conservationx.com/project/id/1515/carbonneutralcommunities) - the project was initially submitted to Conservation X Labs: Hacking Extinction challenge in Behavior Change category. \
 \
 Since then the idea moved from a _community_ (aka sharing experiences) to _crowdsourcing_ (aka sharing results), at least at the beginning. Also, willow plantations were changed to more general offsetting, or even more general (and less massive-scale) compensating.
-
-* [BeNeutral - Similar projects](https://docs.google.com/document/d/1uTJuukSz9q-vVh_eKFLjjytgXqA5IgG8FaSnt0p6Xz8/edit?usp=sharing)
